@@ -37,9 +37,11 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.scss"
+            "node_modules/bootstrap/dist/css/bootstrap.min.css",
+  "src/styles.scss"
+
             ],
-            "scripts": []
+            "scripts": [ "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"]
           },
           "configurations": {
             "production": {
@@ -107,5 +109,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "cfcc003d-74fb-4358-85a9-35f2dfc5a08a"
   }
 }

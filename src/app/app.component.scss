@@ -1,0 +1,116 @@
+/* Container */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 24px;
+
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.7);
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Logo */
+.navbar__logo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2933;
+}
+
+/* Menu */
+.navbar__menu {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.navbar__menu a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #6b7280;
+  padding-bottom: 4px;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.navbar__menu a:hover {
+  color: #2563eb;
+}
+
+/* Active route */
+.navbar__menu a.active {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
+
+/* Right section */
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Notification */
+.navbar__icon {
+  position: relative;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.navbar__icon:hover {
+  background: #f3f4f6;
+}
+
+.navbar__dot {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 6px;
+  height: 6px;
+  background: red;
+  border-radius: 50%;
+}
+
+/* Profile */
+.navbar__profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 600;
+}
+
+/* Logout button */
+.navbar__logout {
+  padding: 6px 12px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.navbar__logout:hover {
+  background: #dc2626;
+}
